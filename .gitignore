@@ -1,37 +1,29 @@
 # Python bytecode and cache
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[cod]
 
-# Jupyter Notebook
+# Jupyter
 .ipynb_checkpoints/
 
-# VS Code Project files
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment / secrets
+.env
+*.env
+
+# Editor and OS artifacts
 .vscode/
 *.code-workspace
-
-# OS files
+.idea/
 .DS_Store
 Thumbs.db
 
-# Data files (DO NOT TRACK CSVs or large data)
+# Datasets are never tracked; each project also ignores its own data/ and outputs/
 *.csv
 *.h5
 *.hdf5
 *.xlsx
-
-# Environment files
-.env
-*.env
-
-# Plots and images (optional, add if not sharing images)
-*.png
-*.jpg
-*.jpeg
-
-# Package management folders
-venv/
-env/
-.venv/
-ENV/
